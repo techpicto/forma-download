@@ -10,7 +10,7 @@ Forma konverterer og komprimerer video, lyd, fotos, PDF og dokumenter i Windows 
 | `Forma-…-portable.zip` | Uden installation: pak ud, og start `Forma.exe` |
 | `SHA256.txt` | Kontrolsummer |
 
-Installationsvinduerne er foreløbig kun på russisk. Selve programmet findes på dansk, engelsk, tysk og russisk.
+Både installationsprogrammet og selve Forma findes på dansk, engelsk, tysk og russisk.
 
 **English:** Forma converts and compresses video, audio, photos, PDFs and documents on Windows 11, entirely on your own computer. Get the installer or the zip from [the latest release](../../releases/latest).
 
